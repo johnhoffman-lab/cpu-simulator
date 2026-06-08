@@ -1,0 +1,68 @@
+addi $t0, $zero, 1
+addi $t1, $zero, 2
+addi $t2, $zero, -1
+addi $t3, $zero, 5
+addi $t4, $zero, 5
+addi $t5, $zero, 256
+cache 1
+add $s0, $t0, $t1
+addu $s1, $t0, $t1
+and $s2, $t0, $t1
+nor $s3, $t0, $t1
+or $s4, $t0, $t1
+xor $s5, $t0, $t1
+slt $s6, $t0, $t1
+sltu $s7, $t0, $t1
+sub $s0, $t1, $t0
+subu $s1, $t1, $t0
+sll $s2, $t0, 3
+srl $s3, $t0, 1
+sra $s4, $t2, 1
+mult $t0, $t1
+multu $t0, $t1
+mfhi $s5
+mflo $s6
+mthi $t3
+mtlo $t4
+div $t3, $t0
+divu $t3, $t0
+mfhi $s7
+mflo $s0
+addi $t6, $t0, 10
+addiu $t7, $t0, 10
+andi $t6, $t0, 3
+ori $t7, $t0, 3
+xori $t6, $t0, 3
+slti $t7, $t0, 10
+sltiu $t7, $t0, 10
+lui $t8, 4660
+sw $t0, 0($t5)
+sw $t1, 4($t5)
+lw $t9, 0($t5)
+lw $t8, 4($t5)
+sh $t0, 8($t5)
+lh $t9, 8($t5)
+lhu $t8, 8($t5)
+sb $t0, 12($t5)
+lb $t9, 12($t5)
+lbu $t8, 12($t5)
+swl $t0, 16($t5)
+lwl $t9, 16($t5)
+swr $t0, 20($t5)
+lwr $t8, 20($t5)
+cache 0
+beq $t0, $t1, 1
+bne $t3, $t4, 1
+bgez $t2, 1
+bgezal $t2, 1
+bgtz $t2, 1
+blez $t0, 1
+bltz $t0, 1
+bltzal $t0, 1
+addi $t9, $zero, 264
+jr $t9
+j 67
+jal 67
+jalr $s0, $t9
+cache 2
+halt
